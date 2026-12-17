@@ -1,6 +1,6 @@
 # Public Release: Firemaster® 550 (FM550) Model Analyses
 
-This directory contains the code used to generate the computational analyses for the paper **Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons to assess inwardly rectifying potassium channels as a target of perinatal flame retardant exposure**. In this investigation, the simulation workflows are used to study prairie vole (*Microtus ochrogaster*) nucleus accumbens medium spiny neurons (MSNs) under FM550-associated and ion-channel conductance manipulations.
+This directory contains the code used to generate the computational analyses for the paper **Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons identifies inwardly rectifying potassium channels as a target of perinatal flame retardant exposure**. In this investigation, the simulation workflows are used to study prairie vole (*Microtus ochrogaster*) nucleus accumbens medium spiny neurons (MSNs) under FM550-associated and ion-channel conductance manipulations.
 
 These scripts are a focused analysis resource, not a comprehensive model of prairie vole MSN biology. They are intended to show how the model was applied in this investigation and to provide a starting point for researchers who want to adapt comparable simulations and analyses for prairie vole MSNs. Results should be interpreted within the assumptions, cell selections, stimulus protocols, and conductance manipulations defined in the individual figure packages.
 
@@ -18,7 +18,7 @@ Lindroos R and Hellgren Kotaleski J. Predicting complex spikes in striatal proje
 
 Krentzel AA, Kimble LC, Dorris DM, Horman BM, Meitzen J, Patisaul HB. FireMaster® 550 (FM 550) exposure during the perinatal period impacts partner preference behavior and nucleus accumbens core medium spiny neuron electrophysiology in adult male and female prairie voles, Microtus ochrogaster. Horm Behav. 2021 Aug;134:105019. doi: 10.1016/j.yhbeh.2021.105019. Epub 2021 Jun 25. PMID: 34182292; PMCID: PMC8403633.
 
-Kamjula A, Gaeta EM, Meitzen J. Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons to assess inwardly rectifying potassium channels as a target of perinatal flame retardant exposure. *Manuscript under review.*
+Kamjula A, Gaeta EM, Meitzen J. (2026). Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons identifies inwardly rectifying potassium channels as a target of perinatal flame retardant exposure. *NeuroToxicology*, 103610. https://doi.org/10.1016/j.neuro.2026.103610
 
 ## Requirements
 
