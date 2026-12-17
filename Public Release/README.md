@@ -18,7 +18,7 @@ Lindroos R and Hellgren Kotaleski J. Predicting complex spikes in striatal proje
 
 Krentzel AA, Kimble LC, Dorris DM, Horman BM, Meitzen J, Patisaul HB. FireMaster® 550 (FM 550) exposure during the perinatal period impacts partner preference behavior and nucleus accumbens core medium spiny neuron electrophysiology in adult male and female prairie voles, Microtus ochrogaster. Horm Behav. 2021 Aug;134:105019. doi: 10.1016/j.yhbeh.2021.105019. Epub 2021 Jun 25. PMID: 34182292; PMCID: PMC8403633.
 
-Kamjula A, Gaeta EM, Meitzen J. (2026). Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons identifies inwardly rectifying potassium channels as a target of perinatal flame retardant exposure. *NeuroToxicology*, 103610. https://doi.org/10.1016/j.neuro.2026.103610
+Kamjula, A., Gaeta, E. M., & Meitzen, J. (2027). Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons identifies inwardly rectifying potassium channels as a target of perinatal flame retardant exposure. *NeuroToxicology, 118*, 103610. https://doi.org/10.1016/j.neuro.2026.103610
 
 ## Requirements
 
